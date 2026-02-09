@@ -3,3 +3,5 @@ build/
 .vscode/
 *.log
 .idea
+buildroot_download
+assignment4-result.txt
